@@ -1,7 +1,7 @@
 let modInfo = {
 	name: "The Bob Tree",
 	id: "thebobtree",
-	author: "BobGames",
+	author: "BobGames08",
 	pointsName: "points",
 	modFiles: ["layers.js", "tree.js"],
 
@@ -13,16 +13,17 @@ let modInfo = {
 
 // Set your version in num and name
 let VERSION = {
-	num: "0.0",
-	name: "Literally nothing",
+	num: "1.0",
+	name: "Start of an Idea.",
 }
 
 let changelog = `<h1>Changelog:</h1><br>
-	<h3>v0.0</h3><br>
-		- Added things.<br>
-		- Added stuff.
-		- Not Using This
-		Current End: Idea`
+	<h3>v1.0: Start of an Idea</h3><br>
+		- Added 4 Layers.<br>
+		- Added a bunch of Upgrades.<br>
+		- Added Milestones.<br>
+		- Added 5 Challenges.<br>
+		Current End: Complete Interaction`
 
 let winText = `Congratulations! You have reached the end and beaten this game, but for now...`
 
@@ -80,11 +81,12 @@ function addedPlayerData() { return {
 
 // Display extra things at the top of the page
 var displayThings = [
+	"Current Endgame: Complete Interaction"
 ]
 
 // Determines when the game "ends"
 function isEndgame() {
-	return player.points.gte(new Decimal("e280000000"))
+	return hasChallenge('c', 22)
 }
 
 

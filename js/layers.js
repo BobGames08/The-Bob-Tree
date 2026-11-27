@@ -144,7 +144,7 @@ addLayer("p", {
         if (hasUpgrade('p', 34)) mult = mult.times(upgradeEffect('p', 34))
         if (hasAchievement('a', 32)) mult = mult.times(1.2)
         if (hasUpgrade('e', 22)) mult = mult.times(upgradeEffect('e', 22))
-        if (hasUpgrade('e', 12)) mult = mult.times(1.2)
+        if (hasUpgrade('e', 12)) mult = mult.times(2)
         return mult
     },
     gainExp() { // Calculate the exponent on main currency from bonuses
@@ -318,7 +318,7 @@ addLayer("r", {
     gainMult() {                            // Returns your multiplier to your gain of the prestige resource.
         let mult = new Decimal(1)
         if (hasAchievement('a', 26)) mult = mult.times(1.01)
-        if (hasUpgrade('e', 13)) mult = mult.times(1.2)
+        if (hasUpgrade('e', 13)) mult = mult.times(2)
         if (hasUpgrade('r', 32)) mult = mult.times(upgradeEffect('r', 32))
         if (hasChallenge('c', 21)) mult = mult.times(1.5)
         if (hasAchievement('a', 35)) mult = mult.times(1.05)
@@ -535,7 +535,7 @@ addLayer("c", {
             unlocked() {
                 return hasUpgrade('c', 13)
             },
-            rewardDescription: "Unlock a new Row 1 Layer"
+            rewardDescription: "Beat The Game"
         },
     },
 
@@ -665,12 +665,12 @@ addLayer("e", {
         },
         12: {
             title: "Ampere",
-            description: "+50% Prestige Points and Unlock a Rebirth Upgrade",
+            description: "Double Prestige Point Gain and Unlock a Rebirth Upgrade",
             cost: new Decimal(2),
         },
         13: {
             title: "Watt",
-            description: "+20% Rebirth Points and Unlock a Rebirth Upgrade",
+            description: "Double Rebirth Point Gain and Unlock a Rebirth Upgrade",
             cost: new Decimal(3),
         },
         21: {
