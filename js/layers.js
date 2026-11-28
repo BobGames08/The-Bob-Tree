@@ -100,7 +100,7 @@ addLayer("a", {
         },
         36: {
             name: "We have a test today",
-            tooltip: "Buy Construction",
+            tooltip: "Buy Construct",
             done() { return hasUpgrade('c', 13) }
         }
     }
