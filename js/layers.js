@@ -693,7 +693,7 @@ addLayer("e", {
                 return hasAchievement('a', 34)
             },
             effect() {
-                return player[this.layer].best.add(1).pow(1 / 3)
+                return player[this.layer].best.add(1).pow(0.65)
             },
             effectDisplay() { return format(upgradeEffect(this.layer, this.id)) + "x" },
         },
