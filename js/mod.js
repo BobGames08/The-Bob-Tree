@@ -23,6 +23,7 @@ let changelog = `<h1>Changelog:</h1><br>
 		- Added a bunch of Upgrades.<br>
 		- Added Milestones.<br>
 		- Added 5 Challenges.<br>
+		- Added 18 Achievements.<br>
 		Current End: Complete Interaction`
 
 let winText = `Congratulations! You have reached the end and beaten this game, but for now...`
